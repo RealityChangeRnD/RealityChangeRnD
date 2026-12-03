@@ -102,7 +102,7 @@ No corporate red tape. No committees. Just one builder obsessed with pushing **X
 
 <div align="center">
 
-☁️ **GitHub:** `@your-username` • ☁️ **X / Twitter:** `@your-handle` • ☁️ **Devlog:** `your-website.com`
+☁️ **Profile:** `https://www.linkedin.com/in/mohamedelhawy` • ☁️ **Logs:** `https://www.youtube.com/@RealityChangeRnD` ☁️ 
 
 ```text
 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
