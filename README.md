@@ -1,75 +1,65 @@
-<div align="center">
-
-```text
+ 
+```
       .     .       .  .   . .   .   . .    +  .
-  .     .  :     .    .. :. .___---------___.
-       .  .   .    .  :.:. _".^ .^ ^.  '.. :"-_. .
-    .  :       .  .  .:../:            . .^  :.:\.
-        .   . :: +. :.:/: .   .    .        . . .:\
- .  :    .     . _ :::/:               .  ^ .  . .:\
-  .. . .   . - : :.:./.                        .  .:\
-  .      .     . :..|:                    .  .  ^. .:|
-    .       . : : ..||        .                . . !:|
-  .     . . . ::. ::\(                           . :)/
- .   .     : . : .:.|. ######              .#######::|
-  :.. .  :-  : .:  ::|.#######           ..########:|
- .  .  .  ..  .  .. :\ ########          :######## :/
-  .        .+ :: : -.:\ ########       . ########.:/
-    .  .+   . . . . :.:\. #######       #######..:/
-      :: . . . . ::.:..:.\           .   .   ..:/
-   .   .   .  .. :  -::::.\.       | |     . .:/
-      .  :  .  .  .-:.":.::.\             ..:/
- .      -.   . . . .: .:::.:.\.           .:/
-.   .   .  :      : ....::_:..:\   ___.  :/
-   .   .  .   .:. .. .  .: :.:.:\       :/
-     +   .   .   : . ::. :.:. .:.|\  .:/|
-     .         +   .  .  ...:: ..|  --.:|
-.      . . .   .  .  . ... :..:.."(  ..)"
- .   .       .      :  .   .: ::/  .  .::\
+  .     .  :     .    .. :.       _._       .    .
+       .  .   .    .  :.:.       (o_o)      .  .
+    .  :       .  .  .:..      ___[|]___      .
+        .   . :: +. :.:/     //  |   |  \\      .
+ .  :    .     . _ :::/     ||   | o |   ||   .
+  .. . .   . - : :.:./      ||   |___|   ||     .
+  .      .     . :..|       ()   |   |   ()   .
+    .       . : : ..|            |   |          .
+  .     . . . ::. ::|           _|   |_       .
+ .   .     : . : .:.|          [_______]        .
+  :.. .  :-  : .:  ::  +     .     .     .  +   .
+ .  .  .  ..  .  .. :     .    *      .    .  *
 ```
 
-# ☁️ REALITY CHANGE R&D ☁️
-### *One-Man XR & AI Laboratory Engineering a Better Reality*
+# 🤖 REALITY CHANGE R&D 🤖
+### *One-Man Robotics & Embodied AI Laboratory Engineering a Co-Existent Reality*
 
-> *"Reality is empty, sad and embarrassing☁️*  
-> *I want it overflowing, joyful and extraordinary☁️*  
-> *That is why I try to R&D how to change reality☁️"*
+> *"Most people fear the future; builders light it up from the inside⚙️*
+> *Imagine a brighter world where human spirit and robotic intelligence co-exist in full harmony—wild enough to sound crazy, real enough to build🤖*
+> *That is why I R&D the dawn of our shared reality⚡"*
+
 
 ---
 
 </div>
 
-## 🛸 // MISSION_MANIFESTO
+## ⚙️ // MISSION_MANIFESTO
 
 ```text
-+-------------------------------------------------------------------+
++----------------------------------------------------------------------+
 
-|  [CURRENT REALITY]  --->  ( 🥽 XR + 🧠 AI )  --->  [NEW REALITY]  |
-|   Empty & Mundane          Alchemical R&D        Joyful & Alive   |
-+-------------------------------------------------------------------+
+|  [CURRENT REALITY]  --->  ( 🤖 ROBOTS + 🧠 AI )  --->  [NEW REALITY]  |
+|   Empty & Mundane           Symbiotic R&D             Joyful & Alive  |
++----------------------------------------------------------------------+
 ```
 
-Welcome to **Reality Change R&D** ☁️—an independent, single-operator research lab on a mission to overwrite boring baseline reality. By fusing **Extended Reality (XR)** and **Artificial Intelligence (AI)**, this lab builds worlds, agents, and sensory experiences that make everyday life feel magical, playful, and extraordinary ✨.
+Welcome to **Reality Change R&D** 🤖—an independent, single-operator robotics lab on a mission to transform static baseline reality into a living, shared world. By fusing **Physical Robotics** and **Embodied AI**, this lab builds autonomous machines, expressive companions, and kinetic systems designed to **co-exist alongside humans**—making everyday life feel magical, playful, and extraordinary ✨.
 
 ---
 
-## 🧪 // ACTIVE_RESEARCH_PILLARS
+## 🔧 // ACTIVE_RESEARCH_PILLARS
 
 ```text
-         ☁️  SPATIAL COMPUTING & XR  🥽
-         ├── Persistent Mixed Reality Layers
-         ├── Tactile & Joyful Spatial UI
-         └── World-Scale Interactive Environments
+         ⚙️  PHYSICAL ROBOTICS & KINETICS  🤖
+         ├── Expressive & Safe Human-Robot Interaction (HRI)
+         ├── Tactile & Joyful Mechanical Design
+         └── Everyday Domestic & Street-Scale Companions
 
-         ☁️  EMBODIED & GENERATIVE AI  🧠
-         ├── Autonomous Room-Scale Agents
-         ├── Real-Time Neural World Synthesis
-         └── Emotion-Aware Interactive Systems
+         ⚙️  EMBODIED & CO-EXISTENT AI  🧠
+         ├── Autonomous Room-Scale Navigation & Awareness
+         ├── Real-Time Physical World Understanding
+         └── Emotion-Aware Behavioral Systems
 ```
 
-* 🌈 **Reality Overlays:** Turning blank walls, empty rooms, and quiet streets into living, reactive canvases.
-* 🤖 **Playful Intelligence:** Designing AI companions and entities with soul, curiosity, and spatial awareness.
-* ⚡ **Rapid Solo Prototyping:** From wild 3 AM hypothesis to playable XR/AI build—all engineered under one roof.
+
+| 🦾 KINETIC REALITY | 🤝 HUMAN-ROBOT CO-EXISTENCE | ⚡ RAPID SOLO PROTOTYPING |
+| :---: | :---: | :---: |
+| Bringing physical warmth, movement, and personality into quiet rooms and everyday spaces. | Designing machines with soul, curiosity, and gentle spatial awareness that live harmoniously with people. | From wild 3 AM schematic to walking, rolling, or blinking hardware build—all engineered under one roof. |
+
 
 ---
 
@@ -77,24 +67,22 @@ Welcome to **Reality Change R&D** ☁️—an independent, single-operator resea
 
 | ID | CODENAME | DOMAIN | STATUS | VIBE |
 | :--- | :--- | :--- | :--- | :--- |
-| `01` | **PROJECT_OVERFLOW** | `XR` + `Shaders` | 🟢 **ACTIVE** | Turning empty space into visual wonder ✨ |
-| `02` | **CLOUD_MIND** | `Spatial AI` | 🟡 **PROTOTYPING** | Embodied AI agents living in your room ☁️ |
-| `03` | **JOY_ENGINE** | `HCI` + `Audio/Visual` | 🔵 **RESEARCH** | Micro-interactions built for pure delight 🎉 |
+| `01` | **PROJECT_OVERFLOW** | `Actuators` + `Kinematics` | 🟢 **ACTIVE** | Giving inanimate spaces playful physical life ✨ |
+| `02` | **SERVO_MIND** | `Embodied AI` | 🟡 **PROTOTYPING** | Autonomous robot companions sharing your room 🤖 |
+| `03` | **JOY_ENGINE** | `HRI` + `Sensors` | 🔵 **RESEARCH** | Tactile micro-interactions built for pure delight 🎉 |
 
 ---
 
-## 🧑‍🚀 // THE_SOLO_ARCHITECT
+## 🧑‍🔧 // THE_SOLO_ARCHITECT
 
 ```text
-      .---.
-     /     \      [ ROLE ]   :: Founder, Researcher, Engineer, Dreamer
-
-    | () () |     [ FUEL ]   :: Curiosity, Coffee & Cloud 9 Aesthetics ☁️
-     \  ^  /      [ TARGET ] :: Upgrading Human Perception
-      |||||
+       ___
+      [o_o]       [ ROLE ]   :: Founder, Roboticist, Engineer, Dreamer
+     /|___|\      [ FUEL ]   :: Curiosity, Boba Tea & Servo Motors ⚡
+      /   \       [ TARGET ] :: Human-Robot Co-Existence
 ```
 
-No corporate red tape. No committees. Just one builder obsessed with pushing **XR** and **AI** until reality itself becomes an open-world playground 🚀.
+No corporate red tape. No committees. Just one builder obsessed with pushing **Robotics** and **Embodied AI** until humans and machines share an open-world playground 🚀.
 
 ---
 
@@ -102,11 +90,11 @@ No corporate red tape. No committees. Just one builder obsessed with pushing **X
 
 <div align="center">
 
-☁️ **Profile:** `https://www.linkedin.com/in/mohamedelhawy` • ☁️ **Logs:** `https://www.youtube.com/@RealityChangeRnD` ☁️ 
+🤖 **Profile:** `https://www.linkedin.com/in/mohamedelhawy` • 🤖 **Logs:** `https://www.youtube.com/@RealityChangeRnD` 🤖 
 
 ```text
 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
-   ☁️  Keep dreaming. Keep building. Change reality.  ☁️
+   🤖  Keep dreaming. Keep building. Change reality.  🤖
 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
 ```
 
